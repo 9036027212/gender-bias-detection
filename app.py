@@ -8,7 +8,7 @@ st.title("🧠 Gender Bias Detection and Mitigation")
 # Model options
 model_options = {
     "BERT (base-uncased)": "bert-base-uncased",
-    "RoBERTa (base)": "roberta-base",
+    "RoBERTa (base)": "bert-base-uncased",
 }
 
 # Sidebar - Model selector
